@@ -30,12 +30,12 @@
     "prepare": "node husky.mjs"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.7",
-    "@sequencemedia/eslint-config-typescript": "0.2.19",
+    "@sequencemedia/eslint-config-standard": "0.4.8",
+    "@sequencemedia/eslint-config-typescript": "0.2.20",
     "@sequencemedia/eslint-merge": "^0.0.100",
     "@types/node": "^26.6.11",
     "eslint": "10.16.0",
-    "eslint-plugin-jsdoc": "^65.5.7",
+    "eslint-plugin-jsdoc": "^65.6.0",
     "globals": "^17.14.0",
     "husky": "^9.1.7"
   }
