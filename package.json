@@ -31,11 +31,11 @@
   },
   "devDependencies": {
     "@sequencemedia/eslint-config-standard": "0.4.19",
-    "@sequencemedia/eslint-config-typescript": "0.2.40",
+    "@sequencemedia/eslint-config-typescript": "0.2.41",
     "@sequencemedia/eslint-merge": "^0.0.102",
     "@types/node": "^26.6.12",
     "eslint": "10.17.0",
-    "eslint-plugin-jsdoc": "^65.10.0",
+    "eslint-plugin-jsdoc": "^65.10.1",
     "globals": "^17.15.1",
     "husky": "^9.1.7"
   }
